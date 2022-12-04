@@ -1,3 +1,3 @@
 Intro
 
-We hebben een analyse uitgevoerd aan de hand van de opdracht die we hebben gekregen. Na de opdracht in te zien heb ik deze geforkt om zo te kunnen kijken naar de code die al voor ons is klaargezet. De basis staat er wij moeten alleen de grid per pagina maken.
+Deze opdracht voeren we uit om beter inzicht te krijgen en handiger te worden in het gebruik van CSS Grids.
