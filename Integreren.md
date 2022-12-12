@@ -1,0 +1,1 @@
+Dit is erg makkelijk de gehele opzet staat al in de geforkte repo, er staat zelfs aan gegeven waar je je stuk css voor de grids kunt invoegen. Als je dit goed doet zou het er direct in moeten staan.
