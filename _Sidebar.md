@@ -2,9 +2,6 @@
 
 
 
-## 2. Ontwerpen
-Voor het bouwen van de layouts heb ik gebruik gemaakt van de grid-template-areas, op deze manier hoefde ik tijdens het bouwen alleen nog maar aan te geven hoe en waar ik een elk van de componenten geplaatst wil hebben.
-
 ## 3. Bouwen
 Ik heb in mijn schrift voor elke layout een schets gemaakt. Vervolgens heb ik de lijnen voor getrokken voor de grid layout, hier uit kon ik dan gemakkelijk zien hoeveel rows en hoeveel comlums er nodig waren voor de layout. Tenslotte heb ik overal een geschatte lengte bij gezet in fractions "fr". De schetsen hiervan zal ik verderop in de wiki tonen.
 
