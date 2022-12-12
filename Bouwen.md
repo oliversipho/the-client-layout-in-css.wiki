@@ -1,2 +1,2 @@
-## Ontwerpen
+
 Voor het bouwen van de layouts heb ik gebruik gemaakt van de grid-template-areas, op deze manier hoefde ik tijdens het bouwen alleen nog maar aan te geven hoe en waar ik een elk van de componenten geplaatst wil hebben.
